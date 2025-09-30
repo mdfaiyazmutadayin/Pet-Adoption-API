@@ -1,0 +1,537 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0EA5FEFB-9602-4557-8219-9DA5B453C0CB}|BLL\\BLL.csproj|c:\\users\\faiya\\downloads\\new folder\\net\\pet adoption api\\bll\\services\\adoptionrequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EA5FEFB-9602-4557-8219-9DA5B453C0CB}|BLL\\BLL.csproj|solutionrelative:bll\\services\\adoptionrequestservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EA5FEFB-9602-4557-8219-9DA5B453C0CB}|BLL\\BLL.csproj|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\bll\\services\\shelterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EA5FEFB-9602-4557-8219-9DA5B453C0CB}|BLL\\BLL.csproj|solutionrelative:bll\\services\\shelterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|c:\\users\\faiya\\downloads\\new folder\\net\\pet adoption api\\dal\\repos\\adoptionrequestrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\adoptionrequestrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|c:\\users\\faiya\\downloads\\new folder\\net\\pet adoption api\\dal\\repos\\shelterrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\shelterrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EA5FEFB-9602-4557-8219-9DA5B453C0CB}|BLL\\BLL.csproj|c:\\users\\faiya\\downloads\\new folder\\net\\pet adoption api\\bll\\dtos\\adoptionrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EA5FEFB-9602-4557-8219-9DA5B453C0CB}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\adoptionrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EA5FEFB-9602-4557-8219-9DA5B453C0CB}|BLL\\BLL.csproj|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\bll\\dtos\\shelterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EA5FEFB-9602-4557-8219-9DA5B453C0CB}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\shelterdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EA5FEFB-9602-4557-8219-9DA5B453C0CB}|BLL\\BLL.csproj|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\bll\\dtos\\petdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EA5FEFB-9602-4557-8219-9DA5B453C0CB}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\petdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EA5FEFB-9602-4557-8219-9DA5B453C0CB}|BLL\\BLL.csproj|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\bll\\services\\petsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EA5FEFB-9602-4557-8219-9DA5B453C0CB}|BLL\\BLL.csproj|solutionrelative:bll\\services\\petsservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\dal\\ef\\tables\\pets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|solutionrelative:dal\\ef\\tables\\pets.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\dal\\ef\\tables\\adoptionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|solutionrelative:dal\\ef\\tables\\adoptionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\dal\\repos\\customerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\customerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\dal\\repos\\petrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\petrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93B9A417-0ED5-482F-A2DA-C163290AD8F8}|Presentation API\\Presentation API.csproj|c:\\users\\faiya\\downloads\\new folder\\net\\pet adoption api\\presentation api\\controllers\\adoptionrequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93B9A417-0ED5-482F-A2DA-C163290AD8F8}|Presentation API\\Presentation API.csproj|solutionrelative:presentation api\\controllers\\adoptionrequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EA5FEFB-9602-4557-8219-9DA5B453C0CB}|BLL\\BLL.csproj|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\bll\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EA5FEFB-9602-4557-8219-9DA5B453C0CB}|BLL\\BLL.csproj|solutionrelative:bll\\services\\customerservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\dal\\ef\\tables\\shelter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|solutionrelative:dal\\ef\\tables\\shelter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93B9A417-0ED5-482F-A2DA-C163290AD8F8}|Presentation API\\Presentation API.csproj|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\presentation api\\controllers\\sheltercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93B9A417-0ED5-482F-A2DA-C163290AD8F8}|Presentation API\\Presentation API.csproj|solutionrelative:presentation api\\controllers\\sheltercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EA5FEFB-9602-4557-8219-9DA5B453C0CB}|BLL\\BLL.csproj|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\bll\\dtos\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EA5FEFB-9602-4557-8219-9DA5B453C0CB}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0EA5FEFB-9602-4557-8219-9DA5B453C0CB}|BLL\\BLL.csproj|c:\\users\\faiya\\downloads\\new folder\\net\\pet adoption api\\bll\\dtos\\notificationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0EA5FEFB-9602-4557-8219-9DA5B453C0CB}|BLL\\BLL.csproj|solutionrelative:bll\\dtos\\notificationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\dal\\repos\\irepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|solutionrelative:dal\\repos\\irepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\dal\\interfaces\\ipetfeature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\ipetfeature.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93B9A417-0ED5-482F-A2DA-C163290AD8F8}|Presentation API\\Presentation API.csproj|c:\\users\\faiya\\downloads\\new folder\\net\\pet adoption api\\presentation api\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93B9A417-0ED5-482F-A2DA-C163290AD8F8}|Presentation API\\Presentation API.csproj|solutionrelative:presentation api\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{93B9A417-0ED5-482F-A2DA-C163290AD8F8}|Presentation API\\Presentation API.csproj|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\presentation api\\controllers\\petcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{93B9A417-0ED5-482F-A2DA-C163290AD8F8}|Presentation API\\Presentation API.csproj|solutionrelative:presentation api\\controllers\\petcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\dal\\interfaces\\ipetrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\ipetrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\dal\\dataaccessfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|solutionrelative:dal\\dataaccessfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\dal\\interfaces\\icustomerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|solutionrelative:dal\\interfaces\\icustomerrepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\dal\\ef\\tables\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|solutionrelative:dal\\ef\\tables\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\dal\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|solutionrelative:dal\\migrations\\configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\dal\\ef\\umscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E4758D4B-DC33-44C0-B6AD-0F45E2675A51}|DAL\\DAL.csproj|solutionrelative:dal\\ef\\umscontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\DTOs\\AdoptionDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BLL\\DTOs\\AdoptionDTO.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\Presentation API\\Controllers\\AdoptionController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Presentation API\\Controllers\\AdoptionController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\Services\\AdoptionService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BLL\\Services\\AdoptionService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdoptionRequestDTO.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\DTOs\\AdoptionRequestDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\AdoptionRequestDTO.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\DTOs\\AdoptionRequestDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\AdoptionRequestDTO.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T03:22:51.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ShelterRepo.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\Repos\\ShelterRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\ShelterRepo.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\Repos\\ShelterRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\ShelterRepo.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T03:51:31.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AdoptionRequestRepo.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\Repos\\AdoptionRequestRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\AdoptionRequestRepo.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\Repos\\AdoptionRequestRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\AdoptionRequestRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T03:45:23.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ShelterService.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\Services\\ShelterService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\ShelterService.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\Services\\ShelterService.cs",
+              "RelativeToolTip": "BLL\\Services\\ShelterService.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAtwCoAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:07:21.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdoptionRequestService.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\Services\\AdoptionRequestService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\AdoptionRequestService.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\Services\\AdoptionRequestService.cs",
+              "RelativeToolTip": "BLL\\Services\\AdoptionRequestService.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAA3wDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T03:38:46.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ShelterDTO.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\DTOs\\ShelterDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\ShelterDTO.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\DTOs\\ShelterDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\ShelterDTO.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwA8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:20:20.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PetDTO.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\DTOs\\PetDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\PetDTO.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\DTOs\\PetDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\PetDTO.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvxMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:18:34.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PetsService.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\Services\\PetsService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\PetsService.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\Services\\PetsService.cs",
+              "RelativeToolTip": "BLL\\Services\\PetsService.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwBMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:06:02.578Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Pets.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\EF\\Tables\\Pets.cs",
+              "RelativeDocumentMoniker": "DAL\\EF\\Tables\\Pets.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\EF\\Tables\\Pets.cs",
+              "RelativeToolTip": "DAL\\EF\\Tables\\Pets.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T12:58:39.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdoptionRequest.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\EF\\Tables\\AdoptionRequest.cs",
+              "RelativeDocumentMoniker": "DAL\\EF\\Tables\\AdoptionRequest.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\EF\\Tables\\AdoptionRequest.cs",
+              "RelativeToolTip": "DAL\\EF\\Tables\\AdoptionRequest.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T13:22:38.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PetRepo.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\Repos\\PetRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\PetRepo.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\Repos\\PetRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\PetRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T19:41:18.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CustomerRepo.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\Repos\\CustomerRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\CustomerRepo.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\Repos\\CustomerRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\CustomerRepo.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAA5wCEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T10:37:14.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdoptionRequestController.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\Presentation API\\Controllers\\AdoptionRequestController.cs",
+              "RelativeDocumentMoniker": "Presentation API\\Controllers\\AdoptionRequestController.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\Presentation API\\Controllers\\AdoptionRequestController.cs",
+              "RelativeToolTip": "Presentation API\\Controllers\\AdoptionRequestController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAA8AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T03:40:16.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CustomerService.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\Services\\CustomerService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\CustomerService.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\Services\\CustomerService.cs",
+              "RelativeToolTip": "BLL\\Services\\CustomerService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:06:43.159Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Shelter.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\EF\\Tables\\Shelter.cs",
+              "RelativeDocumentMoniker": "DAL\\EF\\Tables\\Shelter.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\EF\\Tables\\Shelter.cs",
+              "RelativeToolTip": "DAL\\EF\\Tables\\Shelter.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwBAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T13:29:37.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ShelterController.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\Presentation API\\Controllers\\ShelterController.cs",
+              "RelativeDocumentMoniker": "Presentation API\\Controllers\\ShelterController.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\Presentation API\\Controllers\\ShelterController.cs",
+              "RelativeToolTip": "Presentation API\\Controllers\\ShelterController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:14:23.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\Presentation API\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "Presentation API\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\Presentation API\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "Presentation API\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:12:34.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CustomerDTO.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\DTOs\\CustomerDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\CustomerDTO.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\DTOs\\CustomerDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\CustomerDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:17:41.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IRepo.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\Repos\\IRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Repos\\IRepo.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\Repos\\IRepo.cs",
+              "RelativeToolTip": "DAL\\Repos\\IRepo.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwA4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T10:13:51.249Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IPetFeature.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\Interfaces\\IPetFeature.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\IPetFeature.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\Interfaces\\IPetFeature.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\IPetFeature.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T10:56:18.789Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "NotificationDTO.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\DTOs\\NotificationDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\NotificationDTO.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\DTOs\\NotificationDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\NotificationDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T03:22:49.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "PetController.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\Presentation API\\Controllers\\PetController.cs",
+              "RelativeDocumentMoniker": "Presentation API\\Controllers\\PetController.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\Presentation API\\Controllers\\PetController.cs",
+              "RelativeToolTip": "Presentation API\\Controllers\\PetController.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwB0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:13:14.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IPetRepo.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\Interfaces\\IPetRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\IPetRepo.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\Interfaces\\IPetRepo.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\IPetRepo.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T19:20:28.838Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DataAccessFactory.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\DataAccessFactory.cs",
+              "RelativeDocumentMoniker": "DAL\\DataAccessFactory.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\DataAccessFactory.cs",
+              "RelativeToolTip": "DAL\\DataAccessFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T19:53:20.949Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ICustomerRepo.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\Interfaces\\ICustomerRepo.cs",
+              "RelativeDocumentMoniker": "DAL\\Interfaces\\ICustomerRepo.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\Interfaces\\ICustomerRepo.cs",
+              "RelativeToolTip": "DAL\\Interfaces\\ICustomerRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T10:39:44.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AdoptionDTO.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\DTOs\\AdoptionDTO.cs",
+              "RelativeDocumentMoniker": "BLL\\DTOs\\AdoptionDTO.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\DTOs\\AdoptionDTO.cs",
+              "RelativeToolTip": "BLL\\DTOs\\AdoptionDTO.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:19:34.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AdoptionController.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\Presentation API\\Controllers\\AdoptionController.cs",
+              "RelativeDocumentMoniker": "Presentation API\\Controllers\\AdoptionController.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\Presentation API\\Controllers\\AdoptionController.cs",
+              "RelativeToolTip": "Presentation API\\Controllers\\AdoptionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:13:48.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AdoptionService.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\Services\\AdoptionService.cs",
+              "RelativeDocumentMoniker": "BLL\\Services\\AdoptionService.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\BLL\\Services\\AdoptionService.cs",
+              "RelativeToolTip": "BLL\\Services\\AdoptionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T14:07:58.815Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "DAL\\Migrations\\Configuration.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "DAL\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T13:55:54.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UMSContext.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\EF\\UMSContext.cs",
+              "RelativeDocumentMoniker": "DAL\\EF\\UMSContext.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\EF\\UMSContext.cs",
+              "RelativeToolTip": "DAL\\EF\\UMSContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T13:46:37.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\EF\\Tables\\Customer.cs",
+              "RelativeDocumentMoniker": "DAL\\EF\\Tables\\Customer.cs",
+              "ToolTip": "C:\\Users\\faiya\\Downloads\\New folder\\NET\\Pet Adoption API\\DAL\\EF\\Tables\\Customer.cs",
+              "RelativeToolTip": "DAL\\EF\\Tables\\Customer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T13:20:57.334Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
